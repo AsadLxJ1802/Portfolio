@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../src/assets/fonts/inter-v20-latin-regular.woff2') format('woff2'); 
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../src/assets/fonts/inter-v20-latin-600.woff2') format('woff2'); 
+}
+
+.container{
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.containers{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+body {
+  transition: background-color 0.5s, color 0.5s;
+  background-color: #0f172b;
+  color: #ffffff;
+}
+
+
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
